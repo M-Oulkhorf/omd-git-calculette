@@ -25,13 +25,15 @@ public class Calculette {
     
     /**
      * Divise deux entiers.
+     *
      * @param a le dividende
      * @param b le diviseur
      * @return le quotient a / b
+     * @throws ArithmeticException si b est nul
     */
     public static int diviser(int a, int b) {
         if (b == 0) {
-            throw new ArithmeticException("Impossible de diviser par zéro");
+            throw new ArithmeticException("Division par zéro");
         }
         return a / b;
     }
