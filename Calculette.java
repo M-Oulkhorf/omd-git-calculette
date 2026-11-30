@@ -20,7 +20,12 @@ public class Calculette {
     }
 
     public static void main(String[] args) {
-        System.out.println("1 + 3 = " + addition(1, 3));
+        System.out.println("1 + 3 = " + addition(1,3));
+        System.out.println("2 ^ 3 = " + puissance(2, 3));
+    }
+
+    public static int puissance(int base, int exposant) {
+        return (int) Math.pow(base, exposant);
     }
     
     /**
