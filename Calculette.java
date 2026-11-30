@@ -29,9 +29,9 @@ public class Calculette {
      * @param b le diviseur
      * @return le quotient a / b
     */
-    public static int division(int a, int b) {
+    public static int diviser(int a, int b) {
         if (b == 0) {
-            throw new ArithmeticException("Division par zéro");
+            throw new ArithmeticException("Impossible de diviser par zéro");
         }
         return a / b;
     }
