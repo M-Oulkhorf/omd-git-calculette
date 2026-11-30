@@ -9,6 +9,12 @@ public class Calculette {
         return a - b ;
     }
 
+    /**
+     * Multiplie deux entiers.
+     * @param a premier facteur
+     * @param b second facteur
+     * @return le produit a * b
+    */
     public static int multiplication(int a, int b) {
         return a * b;
     }
