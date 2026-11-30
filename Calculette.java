@@ -31,9 +31,9 @@ public class Calculette {
      * @return le quotient a / b
      * @throws ArithmeticException si b est nul
     */
-    public static int division(int a, int b) {
+    public static int diviser(int a, int b) {
         if (b == 0) {
-            throw new ArithmeticException("Division par zéro interdite");
+            throw new ArithmeticException("Division par zéro");
         }
         return a / b;
     }
